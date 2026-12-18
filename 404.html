@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="2; url=https://kyndra.org/">
+<link rel="canonical" href="https://kyndra.org/">
+<title>Kyndra ist umgezogen · Kyndra has moved</title>
+<script>
+(function () {
+  // Alte Adressen unter raraelel.github.io/Kyndra/… auf kyndra.org abbilden
+  var p = location.pathname.replace(/^\/Kyndra/i, '') || '/';
+  var map = [
+    [/^\/(index\.html)?$/, '/'],
+    [/^\/en\/(index\.html)?$/, '/en/'],
+    [/^\/businessplan\.html$/, '/inside/businessplan.html'],
+    [/^\/en\/businessplan\.html$/, '/inside/en/businessplan.html'],
+    [/^\/docs\//, '/inside/docs/'],
+    [/^\/en\/docs\//, '/inside/en/docs/']
+  ];
+  var target = p;
+  for (var i = 0; i < map.length; i++) {
+    if (map[i][0].test(p)) { target = p.replace(map[i][0], map[i][1]); break; }
+  }
+  location.replace('https://kyndra.org' + target + location.hash);
+})();
+</script>
+<style>body{font-family:system-ui,-apple-system,sans-serif;background:#F4F7F5;color:#14221B;display:flex;min-height:100vh;align-items:center;justify-content:center;margin:0;padding:16px;text-align:center}a{color:#2D6A4F}</style>
+</head>
+<body>
+<p>Kyndra ist umgezogen: <a href="https://kyndra.org/">kyndra.org</a><br>Kyndra has moved: <a href="https://kyndra.org/en/">kyndra.org/en</a></p>
+</body>
+</html>
